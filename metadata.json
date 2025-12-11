@@ -1,0 +1,5 @@
+{
+  "name": "IMS Incoming Goods Transaction",
+  "description": "Inventory Management System module for recording incoming goods transactions with real-time validation and stock updates.",
+  "requestFramePermissions": []
+}
